@@ -50,3 +50,9 @@
 .dark .hextra-footer a:focus {
   color: var(--hx-color-primary-500);
 }
+
+/* Pictures and recordings that follow the site's light or dark toggle */
+html.dark .only-light,
+html:not(.dark) .only-dark {
+  display: none !important;
+}

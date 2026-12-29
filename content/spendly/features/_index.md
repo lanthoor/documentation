@@ -22,22 +22,40 @@ Spendly is made to be quick: tap the add button, enter an amount, pick a categor
 
 Spendly works with INR only, is in English and needs Android 8.0 or newer.
 
+## Trailer
+
+{{< trailer src="images/spendly/features/trailer.mp4" poster="images/spendly/features/trailer.jpg" caption="The Spendly trailer (32 seconds, with music)" label="Spendly trailer, with music and no speech. The words and scenes are described below." >}}
+
+What the trailer shows, in a widescreen cinema style with music and no speech:
+
+1. The words "Every rupee has a story", then the name Spendly and "keep yours on your own phone".
+2. A phone showing the Dashboard, with "Watch the race. Income against spending, at a glance."
+3. An expense being entered, with "Spent it? Log it."
+4. The Analytics screen, with "Know where it went."
+5. Three phones showing Transactions, an expense from a bank SMS and Budgets, with "Bank SMS becomes an entry. You approve it."
+6. "Offline first. No ads. No account. For Android."
+
 ## A look at Spendly
 
 {{< gallery >}}
-{{< screenshot src="images/spendly/features/dashboard.png" caption="Home dashboard" alt="Dashboard for December 2026. A card shows a balance of ₹41,990, 45% kept, with a hare for expenses of ₹50,569 and a tortoise further ahead for income of ₹92,559. Below, Budgets shows ₹9,431 left of all spending, then Groceries, Travel and Food, followed by recent transactions. A bar at the bottom has Dashboard, Transactions, Analytics and Settings, with a separate add button." >}}
-{{< screenshot src="images/spendly/features/add-expense.png" caption="Add expense form" alt="Add expense form with Spent selected and an amount of ₹400, above the line ₹2,820 left in Food before this. In a grid of categories, Food is selected. Below are buttons for the date (Today), the account (My Account) and a receipt, a note reading Lunch with Friends, a number keypad and a Save ₹400 button." >}}
-{{< screenshot src="images/spendly/features/analytics.png" caption="Analytics for a month" alt="Analytics screen with Month selected. The headline says ₹1,560 less than you’d spent by this time last month. A line chart shows the running total for December staying below November’s and under a ₹60,000 budget line, with a Show as a list button. Below, Where it went compares categories with 1 to 29 November: Rent ₹18,000, same; Groceries ₹7,030, ₹2,920 more; Investments ₹6,000, same; Food ₹5,180, ₹2,020 more; Travel ₹4,330, ₹7,650 less; Shopping ₹2,890, ₹1,010 less." >}}
+{{< screenshot src="images/spendly/features/dashboard.png" dark="images/spendly/features/dashboard-dark.png" caption="Home dashboard" alt="Dashboard for December 2026. A card shows a balance of ₹41,990, 45% kept, with a hare for expenses of ₹50,569 and a tortoise further ahead for income of ₹92,559. Below, Budgets shows ₹9,431 left of all spending, then Groceries, Travel and Food, followed by recent transactions. A bar at the bottom has Dashboard, Transactions, Analytics and Settings, with a separate add button." >}}
+{{< screenshot src="images/spendly/features/add-expense.png" dark="images/spendly/features/add-expense-dark.png" caption="Add expense form" alt="Add expense form with Spent selected and an amount of ₹400, above the line ₹2,820 left in Food before this. In a grid of categories, Food is selected. Below are buttons for the date (Today), the account (My Account) and a receipt, a note reading Lunch with Friends, a number keypad and a Save ₹400 button." >}}
+{{< screenshot src="images/spendly/features/analytics.png" dark="images/spendly/features/analytics-dark.png" caption="Analytics for a month" alt="Analytics screen with Month selected. The headline says ₹1,560 less than you’d spent by this time last month. A line chart shows the running total for December staying below November’s and under a ₹60,000 budget line, with a Show as a list button. Below, Where it went compares categories with 1 to 29 November: Rent ₹18,000, same; Groceries ₹7,030, ₹2,920 more; Investments ₹6,000, same; Food ₹5,180, ₹2,020 more; Travel ₹4,330, ₹7,650 less; Shopping ₹2,890, ₹1,010 less." >}}
+{{< screenshot src="images/spendly/features/transactions.png" dark="images/spendly/features/transactions-dark.png" caption="Transactions" alt="Transactions screen with a search box and the filters All, Spent, Received and Category. Entries are grouped by day with a total for each, for example Yesterday: Masala dosa and coffee ₹180 and Auto to office ₹120." >}}
+{{< screenshot src="images/spendly/features/budgets.png" dark="images/spendly/features/budgets-dark.png" caption="Budgets" alt="Budgets screen. A card says ₹9,431 left of all spending in December, 84% used. Below, each category has a progress bar: Groceries ₹970 left, Travel ₹670 left, Food ₹2,820 left, Shopping ₹2,110 left and Media ₹860 left." >}}
+{{< screenshot src="images/spendly/features/bank-sms.png" dark="images/spendly/features/bank-sms-dark.png" caption="An expense from a bank SMS" alt="Transactions screen with a card headed New from SMS: HDFC Debit Transaction, ₹450, with the buttons Looks right and Change. The same expense is listed under Today." >}}
 {{< /gallery >}}
 
-{{< recording src="images/spendly/features/tour.mp4" caption="A short tour (13 seconds, no sound)" label="Screen recording of a short tour of Spendly. The steps are listed below." >}}
+### Tour
 
-What the recording shows:
+{{< recording src="images/spendly/features/tour.mp4" dark="images/spendly/features/tour-dark.mp4" caption="A tour (31 seconds, no sound)" label="Screen recording of a tour of Spendly, with each touch shown as a dot. The steps are listed below." >}}
 
-1. On the Dashboard, the add button is tapped.
-2. A ₹230 Food expense is entered and saved.
-3. **Analytics** is opened.
-4. **Transactions** is opened, with the new expense at the top.
+What the recording shows, with a dot wherever the screen is touched:
+
+1. On the Dashboard, the top card is swiped from the month to the calendar year and the financial year, then back.
+2. The add button is tapped, and a ₹230 Food expense is entered and saved.
+3. **Analytics** is opened and scrolled down to the pie chart.
+4. Back on the Dashboard, **See all** opens Budgets.
 
 ## Good to know
 

@@ -1,4 +1,7 @@
 <figure style="max-width: 320px; margin: 1.5rem auto;">
-  <img src="{{ .Get "src" | relURL }}" alt="{{ .Get "alt" }}" width="1080" height="2400" loading="lazy" style="width: 100%; height: auto; border: 1px solid #8884; border-radius: 16px;">
+  <img src="{{ .Get "src" | relURL }}" {{ with .Get "dark" }}class="only-light" {{ end }}alt="{{ .Get "alt" }}" width="1080" height="2400" loading="lazy" style="width: 100%; height: auto; border: 1px solid #8884; border-radius: 16px;">
+  {{- with .Get "dark" }}
+  <img src="{{ . | relURL }}" class="only-dark" alt="{{ $.Get "alt" }}" width="1080" height="2400" loading="lazy" style="width: 100%; height: auto; border: 1px solid #8884; border-radius: 16px;">
+  {{- end }}
   <figcaption style="text-align: center;">{{ .Get "caption" }}</figcaption>
 </figure>

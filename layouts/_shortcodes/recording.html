@@ -1,4 +1,7 @@
 <figure style="max-width: 320px; margin: 1.5rem auto;">
-  <video src="{{ .Get "src" | relURL }}" aria-label="{{ .Get "label" }}" width="540" height="1200" controls muted playsinline preload="metadata" style="width: 100%; height: auto; border: 1px solid #8884; border-radius: 16px;"></video>
+  <video src="{{ .Get "src" | relURL }}" {{ with .Get "dark" }}class="only-light" {{ end }}aria-label="{{ .Get "label" }}" width="540" height="1200" controls muted playsinline preload="metadata" style="width: 100%; height: auto; border: 1px solid #8884; border-radius: 16px;"></video>
+  {{- with .Get "dark" }}
+  <video src="{{ . | relURL }}" class="only-dark" aria-label="{{ $.Get "label" }}" width="540" height="1200" controls muted playsinline preload="metadata" style="width: 100%; height: auto; border: 1px solid #8884; border-radius: 16px;"></video>
+  {{- end }}
   <figcaption style="text-align: center;">{{ .Get "caption" }}</figcaption>
 </figure>

@@ -1,0 +1,4 @@
+<figure style="margin: 1.5rem 0;">
+  <video src="{{ .Get "src" | relURL }}" poster="{{ .Get "poster" | relURL }}" aria-label="{{ .Get "label" }}" width="1280" height="720" controls playsinline preload="metadata" style="width: 100%; height: auto; background: #000; border-radius: 12px;"></video>
+  <figcaption style="text-align: center;">{{ .Get "caption" }}</figcaption>
+</figure>
