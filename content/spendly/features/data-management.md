@@ -37,7 +37,7 @@ On Android 9 and newer, Android can also include Spendly's data in your Google b
 
 ## Screen capture
 
-{{< recording src="images/spendly/data-management/backup-restore.mp4" caption="Backing up and restoring (47 seconds, no sound)" label="Screen recording of exporting a backup to a JSON file and restoring from it. The steps are listed below." >}}
+{{< recording src="images/spendly/data-management/backup-restore.mp4" caption="Backing up and restoring (43 seconds, no sound)" label="Screen recording of exporting a backup to a JSON file and restoring from it. The steps are listed below." >}}
 
 What the recording shows:
 
@@ -45,4 +45,4 @@ What the recording shows:
 2. A dialog says the export finished, and **OK** is tapped.
 3. **Import from JSON** is tapped and the backup file is chosen.
 4. Spendly asks before replacing the data on the phone, and **Replace** is tapped.
-5. A dialog says the import finished, and **OK** is tapped.
+5. A dialog says the import finished.
