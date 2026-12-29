@@ -12,7 +12,7 @@ Spendly includes focused tools for day-to-day personal finance tracking, from tr
 
 - [Expense Management](/spendly/features/expense-management/)
 - [Income Tracking](/spendly/features/income-tracking/)
-- [Categories and Tags](/spendly/features/categories-and-tags/)
+- [Categories and Accounts](/spendly/features/categories-and-tags/)
 - [Budget Management](/spendly/features/budget-management/)
 - [Analytics and Insights](/spendly/features/analytics-and-insights/)
 - [Data Management](/spendly/features/data-management/)

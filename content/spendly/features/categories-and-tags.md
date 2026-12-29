@@ -1,30 +1,26 @@
 +++
-title = "Categories and Tags"
+title = "Categories and Accounts"
 slug = "categories-and-tags"
 weight = 3
 prev = "/spendly/features/income-tracking/"
 next = "/spendly/features/budget-management/"
 +++
 
-Organize transactions with a unified category model shared across expenses and income.
+Organize expenses and income with a built-in set of categories, and keep money in separate accounts.
 
-## Key capabilities
+## Categories
 
-- Use predefined categories across all transaction types
-- Maintain consistent grouping for analytics and budgets
-- Customize category visuals with icon and color
-- Reassign entries before deleting a category
+- Food, Travel, Rent, Utilities, Services, Shopping, Media, Healthcare, Gifts, Education, Investments, and Groceries
+- Salary, Freelance, Business, Interest, Refund, and Bonus
+- Others
 
-## Typical flow
+Categories are used for filtering, budgets, and analytics. Spendly does not have custom categories or tags.
 
-1. Review or create categories from settings.
-2. Assign categories while adding transactions.
-3. Use categories to filter lists and analytics views.
-4. Reassign transactions when category cleanup is needed.
+## Accounts
 
-## Notes
-
-- Spendly uses a unified category system rather than separate income and expense sets.
+- Add bank accounts, cards, wallets, loans, and investments under **Settings > Accounts**
+- When you delete an account, its transactions and recurring transactions move to an account you choose
+- The default account, `My Account`, can't be deleted
 
 ## Media placeholders
 

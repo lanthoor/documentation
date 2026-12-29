@@ -6,25 +6,23 @@ prev = "/spendly/features/user-interface/"
 next = "/spendly/changelog/"
 +++
 
-Protect financial data with on-device app lock and lifecycle-aware access controls.
+Lock the app with your phone's screen lock.
 
 ## Key capabilities
 
-- Enable biometric app lock (fingerprint or face unlock)
-- Configure lock timeout windows
-- Re-lock app based on background duration
-- Use full-screen lock overlay with biometric prompt
+- Turn on **App lock** and unlock with your fingerprint or PIN
+- Lock immediately, or after 1, 5, or 15 minutes away
+- While App lock is on, recent apps don't show your amounts. On Android 12 and older this also blocks screenshots
 
 ## Typical flow
 
-1. Open settings and enable app lock.
-2. Set preferred timeout policy.
-3. Move app to background and return after timeout.
-4. Authenticate with biometrics to resume access.
+1. Set up a screen lock on your phone.
+2. Open **Settings** and turn on **App lock**.
+3. Choose when Spendly should lock.
 
-## Notes
+## Device check
 
-- Security controls are designed for local, offline usage.
+Spendly uses Google Play Integrity to check the phone and the app when it starts. It may not run on rooted phones, custom ROMs, or copies installed from outside the Play Store. It still opens when the check can't reach Google.
 
 ## Media placeholders
 

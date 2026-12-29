@@ -3,7 +3,7 @@ title: "Changelog"
 description: "Track all changes, updates, and improvements to Spendly"
 weight: 3
 prev: "/spendly/features/"
-next: "/spendly/changelog/0.9.9/"
+next: "/spendly/changelog/1.2.0/"
 ---
 
 Releases are organized by version number with the most recent changes appearing first.
@@ -11,6 +11,11 @@ Releases are organized by version number with the most recent changes appearing 
 
 ## Versions
 
+- [1.2.0](/spendly/changelog/1.2.0/)
+- [1.1.0](/spendly/changelog/1.1.0/)
+- [1.0.0](/spendly/changelog/1.0.0/)
+- [0.11.0](/spendly/changelog/0.11.0/)
+- [0.10.0](/spendly/changelog/0.10.0/)
 - [0.9.9](/spendly/changelog/0.9.9/)
 - [0.9.8](/spendly/changelog/0.9.8/)
 - [0.9.7](/spendly/changelog/0.9.7/)

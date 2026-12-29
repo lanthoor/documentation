@@ -14,10 +14,10 @@ Spendly is built as a clean alternative: track money clearly, keep data local, a
 
 ## What makes it different
 
-- **Offline first:** no account required and no mandatory cloud sync
-- **Privacy minded:** financial data remains on-device
+- **Offline first:** no account required, and your records stay on your phone
+- **Privacy minded:** no ads, and no server holds your financial data
 - **Practical workflows:** recurring entries, receipt attachments, filters, and category analytics
-- **Data ownership:** full JSON backup and restore support
+- **Data ownership:** export to JSON and restore from it
 
 ## Built for day-to-day use
 

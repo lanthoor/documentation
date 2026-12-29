@@ -6,26 +6,22 @@ prev = "/spendly/features/budget-management/"
 next = "/spendly/features/data-management/"
 +++
 
-Understand spending behavior with timeline views, category distribution, and trend charts.
+See where your money goes and how it compares with the period before.
 
 ## Key capabilities
 
-- View dashboard summaries by month and year
-- Switch between calendar year and financial year
-- Analyze category breakdown with interactive pie chart
-- Track trends using interactive line chart
-- Review recent transactions for quick context
+- Switch between month, calendar year, and financial year
+- Compare spending so far with the same point last month or last year
+- Follow a running total against the previous period
+- See changes by category, and each category's share in a pie chart
+- View spending month by month for a year
+- Show a chart as a list to read every amount
 
 ## Typical flow
 
-1. Open analytics from the main navigation.
-2. Choose time period and year mode.
-3. Inspect chart segments and trend points for details.
-4. Cross-check with transaction list and category filters.
-
-## Notes
-
-- Current exports focus on JSON backups; PDF and CSV reporting are planned.
+1. Open **Analytics**.
+2. Choose month, calendar year, or financial year.
+3. Tap a chart for details, or show it as a list.
 
 ## Media placeholders
 

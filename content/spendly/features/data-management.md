@@ -6,26 +6,28 @@ prev = "/spendly/features/analytics-and-insights/"
 next = "/spendly/features/user-interface/"
 +++
 
-Keep financial records local and portable with structured backup and restore tools.
+Keep your records on your phone, and take them with you when you need to.
 
 ## Key capabilities
 
-- Store data locally using Room on SQLite
-- Export full data to JSON backup
-- Import JSON backups with validation and progress tracking
-- Include receipt attachments in backup data for portability
-- Preserve data across app updates with migration support
+- Export your data to a single JSON file, with receipts included
+- Restore from that file, after confirming that it replaces your data
+- Backup and restore carry on if you leave the app
+- Backups can be up to 500 MB
 
 ## Typical flow
 
-1. Open settings and select export to create a backup file.
-2. Store backup securely in local or cloud file storage.
-3. Use import when restoring or moving to another device.
-4. Verify imported transactions, receipts, and budgets.
+1. Open **Settings > Import and export**.
+2. Export to JSON and keep the file somewhere private. It also has the text of the bank SMS that transactions came from.
+3. To restore, or to move to another phone, import the file.
+
+## Android backup
+
+On Android 9 and newer, Android can also include Spendly's data in your Google backup when that backup is encrypted with your screen lock, and in a transfer to a new phone.
 
 ## Notes
 
-- Currency support is currently INR only.
+- Currency support is INR only.
 
 ## Media placeholders
 

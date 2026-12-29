@@ -6,25 +6,24 @@ prev = "/spendly/features/categories-and-tags/"
 next = "/spendly/features/analytics-and-insights/"
 +++
 
-Plan monthly spending and monitor progress with threshold-based alerts.
+Plan monthly spending and get alerts as you approach your limits.
 
 ## Key capabilities
 
-- Set monthly overall or per-category budgets
-- Compare actual spending against configured limits
-- View progress with visual indicators
-- Receive overspending alerts at 75% and 100%
+- Set a monthly limit for all spending or for one category
+- See how much is left, on the Dashboard and under **Settings > Budgets**
+- Get an alert at 75% and 100% of a limit, and tap it to open Budgets
+- Manage budget alerts separately from other Spendly notifications in Android settings
 
 ## Typical flow
 
-1. Create a monthly budget from the budget section.
-2. Select scope (overall or category-specific) and amount.
-3. Track progress through budget indicators.
-4. Act on notifications when thresholds are crossed.
+1. Open **Settings > Budgets** and add a budget.
+2. Choose all spending or a category, and enter the monthly limit.
+3. Follow the progress on the Dashboard.
 
 ## Notes
 
-- Budget monitoring runs in the background at regular intervals.
+- Budgets are checked in the background every few hours, so an alert may not arrive at once.
 
 ## Media placeholders
 
