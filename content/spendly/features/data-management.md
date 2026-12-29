@@ -29,8 +29,20 @@ On Android 9 and newer, Android can also include Spendly's data in your Google b
 
 - Currency support is INR only.
 
-## Media placeholders
+## Screenshots
 
-##### COMING SOON: Export action screenshot #####
-##### COMING SOON: Import progress screenshot #####
-##### COMING SOON: Backup restore screen capture #####
+{{< screenshot src="images/spendly/data-management/export.png" caption="Export finished" alt="Import and export screen with a dialog: Export finished. 342 records saved. The file is 142 kB. There is an OK button." >}}
+
+{{< screenshot src="images/spendly/data-management/import-progress.png" caption="Import in progress" alt="Import and export screen with a dialog: Importing your data. Reading the file, 5%, with a progress bar and a Cancel button." >}}
+
+## Screen capture
+
+{{< recording src="images/spendly/data-management/backup-restore.mp4" caption="Backing up and restoring (47 seconds, no sound)" label="Screen recording of exporting a backup to a JSON file and restoring from it. The steps are listed below." >}}
+
+What the recording shows:
+
+1. On **Import and export**, **Export to JSON** is tapped and the file is saved to Downloads.
+2. A dialog says the export finished, and **OK** is tapped.
+3. **Import from JSON** is tapped and the backup file is chosen.
+4. Spendly asks before replacing the data on the phone, and **Replace** is tapped.
+5. A dialog says the import finished, and **OK** is tapped.
