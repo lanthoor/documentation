@@ -1,13 +1,17 @@
 +++
 title = "Features"
 slug = "features"
-weight = 2
-prev = "/spendly/about/"
+weight = 1
+prev = "/spendly/"
 next = "/spendly/changelog/"
-aliases = ["/spendly/features/analytics-and-insights/", "/spendly/features/budget-management/", "/spendly/features/categories-and-tags/", "/spendly/features/data-management/", "/spendly/features/expense-management/", "/spendly/features/income-tracking/", "/spendly/features/security/", "/spendly/features/user-interface/"]
+aliases = ["/spendly/about/", "/spendly/features/analytics-and-insights/", "/spendly/features/budget-management/", "/spendly/features/categories-and-tags/", "/spendly/features/data-management/", "/spendly/features/expense-management/", "/spendly/features/income-tracking/", "/spendly/features/security/", "/spendly/features/user-interface/"]
 +++
 
-Spendly is made to be quick: tap the add button, enter an amount, pick a category and save.
+Spendly is an alternative to money apps full of ads, subscriptions and cloud accounts. It is made to be quick: tap the add button, enter an amount, pick a category and save.
+
+- **Offline first:** no account needed, and your records stay on your phone
+- **Private:** no ads, and no server holds your financial data
+- **Yours:** export to a file and restore from it
 
 ## What you can do
 

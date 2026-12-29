@@ -2,7 +2,7 @@
 title = "Spendly"
 slug = "spendly"
 type = "docs"
-next = "/spendly/about/"
+next = "/spendly/features/"
 
 [[cascade]]
 type = "docs"
@@ -27,7 +27,6 @@ The latest version is `1.2.0`, available from [GitHub releases](https://github.c
 
 ## Learn more
 
-- [About Spendly](/spendly/about/)
 - [Spendly Features](/spendly/features/)
 - [Spendly Privacy Policy](/spendly/privacy/)
 - [Spendly Changelog](/spendly/changelog/)
