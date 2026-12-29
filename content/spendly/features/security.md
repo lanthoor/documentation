@@ -29,7 +29,3 @@ Spendly uses Google Play Integrity to check the phone and the app when it starts
 {{< screenshot src="images/spendly/security/app-lock-settings.png" caption="App lock settings" alt="Settings screen. Under Security, App lock is switched on, described as Ask for fingerprint or PIN, and Lock after is set to Immediately." >}}
 
 {{< screenshot src="images/spendly/security/lock-screen.png" caption="Lock screen" alt="Lock screen with a padlock icon, the heading Spendly is locked, the line Use your fingerprint or PIN to continue, and an Unlock button." >}}
-
-## Media placeholders
-
-##### COMING SOON: Biometric unlock screen capture #####
