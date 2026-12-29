@@ -24,8 +24,12 @@ Lock the app with your phone's screen lock.
 
 Spendly uses Google Play Integrity to check the phone and the app when it starts. It may not run on rooted phones, custom ROMs, or copies installed from outside the Play Store. It still opens when the check can't reach Google.
 
+## Screenshots
+
+{{< screenshot src="images/spendly/security/app-lock-settings.png" caption="App lock settings" alt="Settings screen. Under Security, App lock is switched on, described as Ask for fingerprint or PIN, and Lock after is set to Immediately." >}}
+
+{{< screenshot src="images/spendly/security/lock-screen.png" caption="Lock screen" alt="Lock screen with a padlock icon, the heading Spendly is locked, the line Use your fingerprint or PIN to continue, and an Unlock button." >}}
+
 ## Media placeholders
 
-##### COMING SOON: App lock settings screenshot #####
-##### COMING SOON: Lock screen screenshot #####
 ##### COMING SOON: Biometric unlock screen capture #####
