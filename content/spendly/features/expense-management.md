@@ -37,8 +37,20 @@ Track daily spending with a category, account, date, note, and receipts.
 
 - The default account is `My Account`.
 
-## Media placeholders
+## Screenshots
 
-##### COMING SOON: Expense list screenshot #####
-##### COMING SOON: Add expense form screenshot #####
-##### COMING SOON: Expense entry screen capture #####
+{{< screenshot src="images/spendly/expense-management/expense-list.png" caption="Expense list" alt="Transactions screen showing expenses only. A search box sits above the filters All, Spent, Received and Category, with Spent selected. Expenses are grouped by day with a total for each day, for example Yesterday, ₹300 spent: Masala dosa and coffee ₹180 (Food, Wallet) and Auto to office ₹120 (Travel, Wallet). A round add button sits at the bottom right." >}}
+
+{{< screenshot src="images/spendly/expense-management/add-expense.png" caption="Add expense form" alt="Add expense form with Spent selected and an amount of ₹400, above the line ₹2,820 left in Food before this. In a grid of categories, Food is selected. Below are buttons for the date (Today), the account (My Account) and a receipt, a note reading Lunch with Friends, a number keypad and a Save ₹400 button." >}}
+
+## Screen capture
+
+{{< recording src="images/spendly/expense-management/add-expense.mp4" caption="Entering an expense (26 seconds, no sound)" label="Screen recording of entering a ₹230 expense. The steps are listed below." >}}
+
+What the recording shows:
+
+1. The Transactions screen, where the add button at the bottom right is tapped.
+2. The amount 230 is entered on the keypad.
+3. **Food** is chosen, and a line shows what is left in the Food budget.
+4. The note "Dinner with family" is typed.
+5. **Save ₹230** is tapped, and Transactions shows the new expense at the top, under Today.
