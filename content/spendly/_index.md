@@ -23,7 +23,7 @@ Built with Kotlin and Jetpack Compose, it focuses on practical money tracking wi
 
 ## Current status
 
-The latest version is `1.2.0`, available from [GitHub releases](https://github.com/lanthoor/spendly/releases). Google Play currently has `1.0.0`. Spendly works on Android 8.0 and newer.
+The latest version is `1.3.0`, available from [GitHub releases](https://github.com/lanthoor/spendly/releases). Google Play currently has `1.0.0`. Spendly works on Android 8.0 and newer.
 
 ## Learn more
 

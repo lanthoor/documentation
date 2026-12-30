@@ -17,12 +17,13 @@ Spendly is an alternative to money apps full of ads, subscriptions and cloud acc
 
 - Record expenses and income, with a category, account, date, note and receipts
 - Repeat entries daily, weekly or monthly
-- Search and filter your transactions
+- Search your transactions, also by category or account, and filter them
 - Set a monthly budget for all spending or for one category
-- Compare months, calendar years and financial years
+- Compare months, calendar years and financial years, and look back at past months
 - Back up to a file and restore from it
 - Lock the app with your fingerprint or PIN
 - Choose a system, light or dark theme, and use large text or TalkBack
+- Use a layout made for tablets and foldables
 
 Spendly works with INR only, is in English and needs Android 8.0 or newer.
 
