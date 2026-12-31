@@ -6,7 +6,7 @@ prev: "/spendly/changelog/"
 next: false
 ---
 
-**Effective Date:** December 29, 2026
+**Effective Date:** December 31, 2026
 
 This Privacy Policy ("Policy") governs the collection, use, and disclosure of information by Spendly (the "Application", "App", "we", "us", or "our"). By installing, accessing, or using the Application, you ("User", "you", or "your") acknowledge that you have read, understood, and agree to be bound by the terms of this Policy.
 
@@ -45,7 +45,7 @@ To deliver functionality, the Application requests certain device permissions. A
 **3.2. Camera**
 * **Permission:** `android.permission.CAMERA`
 * **Purpose:** To enable capturing receipt images for attachment to transactions.
-* **Data Processing:** Captured images are stored locally on the device. No images are transmitted to external servers.
+* **Data Processing:** Captured images are stored locally on the device. Temporary camera photos in the Application's cache are removed once they are no longer needed. No images are transmitted to external servers.
 * **User Control:** This permission is requested only when the receipt capture feature is used and can be revoked through device settings.
 
 **3.3. Notifications**
@@ -56,8 +56,8 @@ To deliver functionality, the Application requests certain device permissions. A
 
 **3.4. Files**
 * **Permission:** No storage permission is requested. You choose files with the system file picker.
-* **Purpose:** To export and import your data as a JSON file, and to attach receipt files to transactions.
-* **Data Processing:** All file operations occur on your device. A file you save to a cloud storage provider is handled under that provider's policy.
+* **Purpose:** To export and import your data as a backup file, and to attach receipt files to transactions.
+* **Data Processing:** All file operations occur on your device. A backup file is readable by anyone who has it unless you give it a password when you export it. The password is not stored, and a forgotten one cannot be recovered. A file you save to a cloud storage provider is handled under that provider's policy.
 
 **3.5. Network Access**
 * **Permission:** `android.permission.INTERNET` and `android.permission.ACCESS_NETWORK_STATE`
@@ -83,6 +83,7 @@ The Application does not knowingly collect personally identifiable information f
 
 We implement reasonable security measures to protect locally stored data:
 * Financial data is kept in the Application's private storage on your device.
+* An exported backup file can optionally be encrypted with a password that you choose.
 * An optional App lock, using your fingerprint or screen lock, can be enabled to restrict access to the Application.
 * Users are responsible for maintaining the physical security of their devices.
 

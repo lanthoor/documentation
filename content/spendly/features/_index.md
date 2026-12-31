@@ -20,7 +20,7 @@ Spendly is an alternative to money apps full of ads, subscriptions and cloud acc
 - Search your transactions, also by category or account, and filter them
 - Set a monthly budget for all spending or for one category
 - Compare months, calendar years and financial years, and look back at past months
-- Back up to a file and restore from it
+- Back up to a file, with a password if you like, and restore from it
 - Lock the app with your fingerprint or PIN
 - Choose a system, light or dark theme, and use large text or TalkBack
 - Use a layout made for tablets and foldables
@@ -74,7 +74,7 @@ You get an alert at 75% and 100% of a limit. Budgets are checked when you save a
 
 ### Backup and restore
 
-Both are under **Settings > Import and export**. **Restoring replaces the data on your phone.** The backup file includes your receipts and the text of the bank SMS that transactions came from, so keep it somewhere private.
+Both are under **Settings > Import and export**. **Restoring replaces the data on your phone.** The backup file includes your receipts and the text of the bank SMS that transactions came from. You can give it a password when you export it. **A forgotten password can't be recovered**, and versions before 1.4.0 can't restore such a file. Without a password, keep the file somewhere private. A restore leaves out any receipt whose file is missing, damaged or not a picture or PDF, and tells you how many.
 
 On Android 9 and newer, Android can also include Spendly's data in your Google backup when that backup is encrypted with your screen lock, and in a transfer to a new phone.
 

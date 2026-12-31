@@ -18,12 +18,12 @@ Built with Kotlin and Jetpack Compose, it focuses on practical money tracking wi
 - Expense and income tracking with accounts, categories, receipts, and recurring entries
 - Optional transaction detection from bank SMS, covering 40 banks and card issuers
 - Monthly budgets with alerts, and analytics by month, calendar year, and financial year
-- JSON export and import for backups
+- Backups to a file, with an optional password
 - App lock with your fingerprint or PIN
 
 ## Current status
 
-The latest version is `1.3.0`, available from [GitHub releases](https://github.com/lanthoor/spendly/releases). Google Play currently has `1.2.0`. Spendly works on Android 8.0 and newer.
+The latest version is `1.4.0`, available from [GitHub releases](https://github.com/lanthoor/spendly/releases). Google Play currently has `1.2.0`. Spendly works on Android 8.0 and newer.
 
 ## Learn more
 
