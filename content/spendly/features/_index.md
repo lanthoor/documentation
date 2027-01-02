@@ -16,6 +16,8 @@ Spendly is an alternative to money apps full of ads, subscriptions and cloud acc
 ## What you can do
 
 - Record expenses and income, with a category, account, date, note and receipts
+- Add your own categories
+- Link a refund to its expense
 - Repeat entries daily, weekly or monthly
 - Search your transactions, also by category or account, and filter them
 - Set a monthly budget for all spending or for one category
@@ -67,6 +69,14 @@ What the recording shows, with a dot wherever the screen is touched:
 ### Bank SMS
 
 **Read bank SMS** is off until you turn it on in **Settings**, and needs SMS access. Spendly reads transaction messages from a list of bank, card and payment sender IDs, covering 40 banks and card issuers. Check each new transaction, then confirm it with **Looks right** or change it.
+
+### Categories
+
+Add your own under **Settings > Categories**, and rename or delete them there. The built-in ones can't be changed. Deleting a category moves its transactions and recurring transactions to **Others**. If it has a budget, you choose whether to delete the budget or add it to the Others budget.
+
+### Refunds
+
+When you record money received as a **Refund**, **Refund for** links it to the expense it came from. A linked refund lowers what you spent in that expense's category, budget and month, and doesn't count as income. Anything refunded beyond the expense still counts as income.
 
 ### Budget alerts
 
